@@ -1,0 +1,41 @@
+{
+  "title": "Project Calypso",
+  "description": "Optical turbidity sensor using dual-wavelength transmission and side-scatter.",
+  "upload_type": "other",
+  "creators": [
+    {
+      "name": "Schulz, Bobby",
+      "orcid": "0000-0002-9272-4756"
+    },
+    {
+      "name": "Buechler, Corbin"
+    },
+    {
+      "name": "Hayden, Amanda"
+    },
+    {
+      "name": "Nightingale, Aaron"
+    },
+    {
+      "name": "Rogers, Sean"
+    },
+    {
+      "name": "Sundberg, Erik"
+    },
+    {
+      "name": "Wolf, Jacob"
+    },
+    {
+      "name": "Sandell, Chad T."
+    },
+    {
+      "name": "Karwan, Diana L.",
+      "orcid": "0000-0002-4529-0369"
+    },
+    {
+      "name": "Wickert, Andrew D.",
+      "orcid": "0000-0002-9545-3365"
+    }
+  ],
+  "license": "cc-by-sa-4.0"
+}
