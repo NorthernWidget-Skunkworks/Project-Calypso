@@ -28,7 +28,7 @@ title: "Project Calypso"
 version: 0.3.0
 doi: 10.5281/zenodo.8177929
 date-released: 2023-07-26
-url: "https://github.com/MNiMORPH/how-to-build-an-automated-ablation-stake"
+url: "https://github.com/NorthernWidget-Skunkworks/Project-Calypso"
 type: instrumentation
 preferred-citation:
   type: instrumentation
@@ -59,8 +59,7 @@ preferred-citation:
   title: "Project Calypso"
   version: 0.3.0
   doi: 10.5281/zenodo.8177929
-  url: "https://github.com/MNiMORPH/how-to-build-an-automated-ablation-stake"
+  url: "https://github.com/NorthernWidget-Skunkworks/Project-Calypso"
   year: 2023
   month: 7
   day: 26
-  doi: 10.5281/zenodo.8138911
