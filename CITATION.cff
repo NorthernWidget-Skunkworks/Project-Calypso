@@ -30,9 +30,9 @@ version: 0.3.0
 doi: 10.5281/zenodo.8177929
 date-released: 2023-07-26
 url: "https://github.com/NorthernWidget-Skunkworks/Project-Calypso"
-type: instrumentation
+type: hardware
 preferred-citation:
-  type: instrumentation
+  type: generic
   authors:
   - family-names: Schulz
     given-names: Bobby
